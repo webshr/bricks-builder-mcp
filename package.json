@@ -1,0 +1,42 @@
+{
+  "name": "bricks-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Bricks Builder - Manage Bricks pages, templates and elements from Claude Code",
+  "author": "Webshore <hello@webshore.eu>",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "bricks-builder",
+    "wordpress",
+    "page-builder",
+    "claude-code",
+    "api"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "bricks-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "axios": "^1.14.0",
+    "dotenv": "^17.4.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}
